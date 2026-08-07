@@ -24,12 +24,19 @@ This project analyzes IPL batting performance using ball-by-ball data from multi
 
 ## Dataset
 
-The project uses IPL ball-by-ball data containing over **200,000 deliveries** across multiple IPL seasons.
+This project uses the **IPL Complete Dataset (2008–2022)** from Kaggle.
 
-### Files Used
+Due to GitHub's file size limit, the raw dataset is **not included** in this repository.
 
-- `deliveries.csv` – Ball-by-ball information for every IPL match.
-- `matches.csv` – Match-level details such as season, venue, teams, and winner.
+Download the dataset from Kaggle and place the following files inside a `data/` folder:
+
+```text
+data/
+├── deliveries.csv
+└── matches.csv
+```
+
+After downloading the dataset, update the file paths in the notebook if required and run the notebook from the beginning.
 
 ## Project Structure
 
